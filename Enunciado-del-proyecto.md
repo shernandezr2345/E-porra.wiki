@@ -22,7 +22,9 @@ Donde la probabilidad es un valor entre 0 y 1 que representa la probabilidad de 
 
 La ganancia de la casa corresponde a la suma de todas las apuestas menos el total pagado a los apostadores que acertaron el ganador por concepto de sus ganancias. Un valor negativo de ganancia de la casa indica que la casa debe colocar dinero adicional para cubrir el total a pagar en las apuestas ganadoras, es decir la casa pierde dinero.
 
-Tecnologías para el desarrollo
+**Tecnologías para el desarrollo**
 La aplicación que se va a desarrollar es una aplicación muy sencilla, mono usuario y con interfaz de escritorio.
 
 Las tecnologías que se utilizarán para desarrollar el proyecto son: Python como lenguaje de programación, GIT para el control de versiones, SQLite y SQLAlchemy para la base de datos. Para el desarrollo del proyecto se cuenta con la siguiente infraestructura:****
+
+![image](https://github.com/user-attachments/assets/505d3ffc-007b-419f-8022-48c20051e567)
