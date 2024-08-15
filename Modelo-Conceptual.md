@@ -3,3 +3,14 @@ Modelo Conceptual
 ![class-diagram](https://github.com/user-attachments/assets/6b21003f-5ab9-4882-acbc-d467e6d7c414)
 
 Glosario de términos
+
+| Concepto           | Descripción                                                                                                      | Observaciones                                                                                                                                                 |
+|--------------------|------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| UsuarioAdministrador| Usuario general único gestiona las carreras, apostadores, y apuestas.                           | No autenticación                                                                                                                     |
+| Carrera            | Evento donde los competidores participan y los apostadores realizan apuestas.                                    | Puede estar activa o terminada. Se requiere un nombre único y la fecha de la carrera.                                                                          |
+| Competidor         | Participante en una carrera, con una probabilidad asociada de ganar.                                             | La suma de las probabilidades de todos los competidores en una carrera debe ser igual a 1.                                                                     |
+| Apostador          | Persona que realiza apuestas en las carreras.                                                                    | Debe estar registrado en el sistema antes de realizar apuestas.                                                                                               |
+| Apuesta            | Registro de la cantidad de dinero que un apostador coloca en un competidor de una carrera.                       | La ganancia se calcula con base en la cuota del competidor. Las apuestas se pueden editar o eliminar si no se ha terminado la carrera.                         |
+| Cuota              | Factor utilizado para calcular las ganancias de los apostadores que aciertan el ganador de una carrera.          | La cuota se calcula como el inverso de la probabilidad del competidor ganador.                                                                                 |
+| Ganancia de la casa| Diferencia entre la suma total de las apuestas realizadas y el total pagado a los apostadores que ganaron.        | Un valor negativo indica pérdidas para la casa.                                                                                                                |
+
