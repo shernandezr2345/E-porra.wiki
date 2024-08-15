@@ -6,6 +6,7 @@ Glosario de términos
 
 | # | Concepto           | Descripción                                                                                                      | Observaciones                                                                                                                                                 |
 |--------------------|------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+
 |1 | UsuarioAdministrador| Usuario general único gestiona las carreras, apostadores, y apuestas.                           | No autenticación                                                                                                                     |2 |
 |3 | Carrera            | Evento donde los competidores participan y los apostadores realizan apuestas.                                    | Puede estar activa o terminada. Se requiere un nombre único y la fecha de la carrera.                                                                          |
 |4 | Competidor         | Participante en una carrera, con una probabilidad asociada de ganar.                                             | La suma de las probabilidades de todos los competidores en una carrera debe ser igual a 1.                                                                     |
