@@ -1,13 +1,14 @@
 Modelo Conceptual
 
-![class-diagram (1)](https://github.com/user-attachments/assets/be62061b-fc7e-4db3-9d62-5daa83230696)
+![class-diagram (2)](https://github.com/user-attachments/assets/a68f6e6e-ddb2-4795-a749-dd057101123b)
+
 
 Glosario de términos
 
 
 | Concepto                | Descripción                                                                                                      | Observaciones                                                                                                                                                 |
 |-------------------------|------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Carrera                 | Evento donde los competidores participan y los apostadores realizan apuestas.                                    | Puede estar activa o terminada. Se requiere un nombre único y la fecha de la carrera.                                                                          |
+| Carrera                 | Representa los eventos o carreras de cualquier tipo (caballos, fórmula 1, atletismo, etc) donde los competidores participan y los apostadores realizan apuestas.                                    | Puede estar activa o terminada la carrera                                                                          |
 | Competidor              | Participante en una carrera, con una probabilidad asociada de ganar.                                             | La suma de las probabilidades de todos los competidores en una carrera debe ser igual a 1.                                                                     |
 | Apostador               | Persona que realiza apuestas en las carreras.                                                                    | Debe estar registrado en el sistema antes de realizar apuestas.                                                                                               |
 | Apuesta                 | Registro de la cantidad de dinero que un apostador coloca en un competidor de una carrera.                       | La ganancia se calcula con base en la cuota del competidor. Las apuestas se pueden editar o eliminar si no se ha terminado la carrera.                         |
