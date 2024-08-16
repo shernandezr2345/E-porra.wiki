@@ -9,3 +9,4 @@
 | HU007 | Listar  apostadores | **_COMO_** usuario administrador **_QUIERO_**  acceder y visualizar un listado de apostadores **_PARA_** gestionar los apostadores existentes en el sistema | Administrador |
 | HU008 | Crear apostador | **_COMO_** usuario administrador **_QUIERO_**  crear nuevos apostadores **_PARA_** registrar nuevos participantes en las apuestas | Administrador |
 | HU009 | Editar apostador | **_COMO_** usuario administrador **_QUIERO_**  editar un apostador registrado **_PARA_** actualizar los datos del apostador en caso de que surge algun cambio o error en la informacion de apostador  | Administrador |
+| HU010 | Borrar apostador | **_COMO_** usuario administrador **_QUIERO_**  borrar un apostador **_PARA_** eliminar apostadores que ya no participan o quedaron mal inscritos  | Administrador |
