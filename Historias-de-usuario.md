@@ -2,5 +2,7 @@
 |--------|--------|-------------|--------------------------------------|
 | HU001 | Crear Vista principal | **_COMO_** usuario administrador **_QUIERO_** una vista o pantalla principal **_PARA_** visualizar la descripción de la app "E-porra" y un listado de carreras registradas | Administrador |
 | HU002 | Crear Carrera| **_COMO_** usuario administrador **_QUIERO_** crear una carrera **_PARA_** registrar la información de una carrera nueva | @Usuario |
-| HU002 | Ver información Carrera| **_COMO_** usuario administrador **_QUIERO_** abrir una carrera **_PARA_** ver los detalles específicos de la carrera | @Usuario |
-| [HUAAA](HUAAA) | Nombre | Descripción | @Usuario |
+| HU003 | Editar Carrera| **_COMO_** usuario administrador **_QUIERO_** editar una carrera registrada **_PARA_** actualizar la información de la carrera  | @Usuario |
+| HU004 | Borrar Carrera| **_COMO_** usuario administrador **_QUIERO_** borrar una carrera registrada **_PARA_** eliminar las carreras que no son necesarias mantener en el sistema  | @Usuario |
+| HU005 | Ver información de la Carrera| **_COMO_** usuario administrador **_QUIERO_** abrir una carrera **_PARA_** ver los detalles específicos de la carrera | @Usuario |
+| HU006  | Terminar una carrera | **_COMO_** usuario administrador **_QUIERO_** terminar una carrera que esté en curso **_PARA_** registrar un ganador y poder calcular y distribuir las ganancias a los apostadores | @Usuario |
