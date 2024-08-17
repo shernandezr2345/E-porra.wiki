@@ -8,7 +8,7 @@
 | HU006 | Listar  apostadores | **_COMO_** usuario administrador **_QUIERO_**  acceder y visualizar un listado de apostadores **_PARA_** gestionar los apostadores existentes en el sistema | @Usuario |
 | HU007 | Crear apostador | **_COMO_** usuario administrador **_QUIERO_**  crear nuevo apostador **_PARA_** registrar nuevos participantes en las apuestas | @Usuario |
 | HU008 | Editar apostador | **_COMO_** usuario administrador **_QUIERO_**  editar un apostador registrado **_PARA_** actualizar los datos del apostador en caso de que surge algun cambio o error en la informacion de apostador  | @Usuario |
-| HU09 | Borrar apostador | **_COMO_** usuario administrador **_QUIERO_**  borrar un apostador **_PARA_** eliminar apostadores que ya no participan o quedaron mal inscritos  | @Usuario |
+| HU009 | Borrar apostador | **_COMO_** usuario administrador **_QUIERO_**  borrar un apostador **_PARA_** eliminar apostadores que ya no participan o quedaron mal inscritos  | @Usuario |
 | HU010 | Registro de las apuestas | **_COMO_** usuario administrador **_QUIERO_**  registrar una apuesta enlazando un apostador en una carrera **_PARA_** poder pagar correctamente a quienes hayan acertado con el resultado de dicho evento  | @Usuario |
 | HU0011  | Gestiòn de apuestas| **_COMO_** usuario administrador **_QUIERO_** visualizar la información de las apuestas asociadas a una carrera **_PARA_**  gestionar las apuestas registradas, incluyendo su visualización, edición o eliminación. | @Usuario |
 | HU0012  | Terminar una carrera | **_COMO_** usuario administrador **_QUIERO_** terminar una carrera que esté en curso y asignarle un ganador **_PARA_**  poder calcular y distribuir las ganancias a los apostadores | @Usuario |
