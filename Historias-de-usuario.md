@@ -1,7 +1,7 @@
 | Código | Nombre | Descripción | Responsable de detallar la historia |
 |--------|--------|-------------|--------------------------------------|
 | HU001 | Crear Vista principal | **_COMO_** usuario administrador **_QUIERO_** una vista o pantalla principal **_PARA_** visualizar la descripción de la app "E-porra" y un listado de carreras registradas | Administrador |
-| HU002 | Crear Carrera| **_COMO_** usuario administrador **_QUIERO_** crear una carrera **_PARA_** registrar la información de una carrera nueva  indicando un nombre, los competidores y sus probabilidades de ganar | @Usuario |
+| HU002 | Crear Carrera| **_COMO_** usuario administrador **_QUIERO_** crear una carrera  registrando la información de una carrera nueva  indicando un nombre, los competidores y sus probabilidades de ganar **_PARA_** que se habiliten las apuestas a los usuarios apostadores | @Usuario |
 | HU003 | Editar Carrera| **_COMO_** usuario administrador **_QUIERO_** editar una carrera registrada **_PARA_** actualizar la información de la carrera  | @Usuario |
 | HU004 | Borrar Carrera| **_COMO_** usuario administrador **_QUIERO_** borrar una carrera registrada **_PARA_** eliminar las carreras que no son necesarias mantener en el sistema  | @Usuario |
 | HU005 | Ver información de la Carrera| **_COMO_** usuario administrador **_QUIERO_** abrir una carrera **_PARA_** ver los detalles específicos de la carrera y la información de las apuestas asociadas a esta | @Usuario |
